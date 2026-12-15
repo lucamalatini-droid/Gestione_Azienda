@@ -59,6 +59,8 @@ public abstract class Dipendente
         return indirizzo;
     }
     
+    public abstract double guadagno();
+    
     public String toString()
     {
         return "matricola: "+matricola + "cognome: "+cognome + "nome: "+nome + "indirizzo: "+indirizzo;
