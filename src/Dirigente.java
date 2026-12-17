@@ -1,4 +1,4 @@
-public abstract class Dirigente extends Dipendente 
+public class Dirigente extends Dipendente 
 {
     //attributi
     private double stipendio;

@@ -76,7 +76,7 @@ public class Utility
         return numero;
     }
     //funzione per stampa menu
-    public static int mostraMenu(String titolo, String[] opzioni) 
+    public static int mostraMenu(String titolo,String voceZero, String[] opzioni) 
     {
         System.out.println("\n===========================================");
         System.out.println(" " + titolo.toUpperCase());
@@ -85,7 +85,7 @@ public class Utility
         {
             System.out.println((i + 1) + ". " + opzioni[i]);
         }
-        System.out.println("0. Exit");
+        System.out.println("0. "+ voceZero);
         System.out.println("===========================================");
         return leggiIntero("Scegli un'opzione: ");
     }

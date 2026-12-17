@@ -1,12 +1,12 @@
-public abstract class OperaioSpecial extends Operaio
+public class OperaioSpecial extends Operaio
 {
     //attributi
     private double indennita;
 
     //costruttore
-    public OperaioSpecial(double indennita,double paga,String matricola, String cognome, String nome, String indirizzo)
+    public OperaioSpecial(double indennita,double pagaSpecial,String matricola, String cognome, String nome, String indirizzo)
     {
-        super(paga,matricola, cognome, nome, indirizzo);
+        super(pagaSpecial,matricola, cognome, nome, indirizzo);
         this.indennita = indennita;
     }
 

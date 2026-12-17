@@ -46,6 +46,7 @@ public class Azienda
         if (numDipendenti< MAX_DIPENDENTI)
         {
             System.out.println("Dipendente assunto correttamente");
+            numDipendenti+=1;
             return true;
         }
         else
@@ -81,6 +82,7 @@ public class Azienda
         }
         return totale;
     }
+
     //metodo ricerca
     public int ricerca(String matricola) 
     { 
@@ -93,6 +95,14 @@ public class Azienda
         }
         return -1; // se non lo trova
     }
+
+    //metodo ricerca per nome
+    public int ricercaNome(Dipendente d)
+    {
+        
+    }
+
+   
 }
 
     

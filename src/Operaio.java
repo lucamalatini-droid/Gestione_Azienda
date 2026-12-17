@@ -1,4 +1,4 @@
-public abstract class Operaio extends Dipendente
+public class Operaio extends Dipendente
 {
     //attributi
     protected double paga;
